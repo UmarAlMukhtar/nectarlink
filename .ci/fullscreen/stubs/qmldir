@@ -1,0 +1,17 @@
+module app.nectarlink
+singleton Mirror 1.0 Mirror.qml
+singleton Preferences 1.0 Preferences.qml
+singleton AppController 1.0 AppController.qml
+singleton MediaList 1.0 MediaList.qml
+singleton Theme 1.0 Theme.qml
+singleton Icons 1.0 Icons.qml
+singleton Tokens 1.0 Tokens.qml
+MirrorWindow 1.0 MirrorWindow.qml
+VideoView 1.0 VideoView.qml
+Button 1.0 Button.qml
+Icon 1.0 Icon.qml
+IconButton 1.0 IconButton.qml
+RoundedImage 1.0 RoundedImage.qml
+Spinner 1.0 Spinner.qml
+Txt 1.0 Txt.qml
+WindowPlacement 1.0 WindowPlacement.qml
